@@ -5,7 +5,7 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 
 # Inception: Saving Between Chats (Core)
 
-**Core skill, Inception alpha 0.8 (11/25/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
+**Core skill, Inception alpha 0.9 (11/29/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
 
 **Where this applies:** only in projects whose instructions say "Part of Inception".
 
@@ -36,11 +36,13 @@ Read `manual.md` in full and the to-do. Ask what they want to work on. Don't pit
 - **Saving fails** (no way to write project files): say so at once, give them the text to keep, and suggest a feedback note. Never say "Saved" unless the file was written.
 
 ## After the chat compresses: "RS" (recovery save)
-When the chat has been compressed, the next save rebuilds from the real earlier messages (search this chat's history), not from the summary. The owner can trigger it with **"RS"**. After an RS, offer to move to a new chat (below).
+When the chat has been compressed, the next save rebuilds from the real earlier messages (search this chat's history), not from the summary. The owner can trigger it with **"RS"**. **Every RS ends with the move, without being asked:** the starting prompt in a code block and the new chat's name in its own code block (see "Moving to a new chat"), plus "pin it, unpin the old one". Never just an offer to move. Skip only if the project already moved chats today (say so) or the owner said they're wrapping up.
+
+**Reload this skill before every save and RS**, even mid-chat or after the chat was compressed. Never work from a summary of these steps: a compressed summary drops details.
 
 ## The cleanup commands
 - **LE** (Loose Ends): a numbered list of what's still open: for the owner, waiting on others, not yet saved. Changes nothing. Starts with a **TLDR** (what they must do), then **Details**, numbered straight through.
-- **HK** (Housekeeping): Loose Ends, plus finish or note anything half-done, the inbox check (below), close browser tabs you opened, the quick update check (below), then report and wait for answers, then save.
+- **HK** (Housekeeping): Loose Ends, plus finish or note anything half-done, the inbox check (below), close browser tabs you opened, the quick update check (below), the ideas check-in when it's due (below), then report and wait for answers, then save.
 - **CE** (Check Email): just the inbox check, any time, without the rest of Housekeeping.
 - **WU** (Wrap Up): the short close before stopping: finish or note anything half-done, save if needed, close tabs, a few-line report.
 
@@ -56,11 +58,20 @@ Today: <items>
 Later: <items>
 Rules added this chat: <rules, or "none">
 ```
-Suggest the new chat's name: project short name plus today's date as YYYYMMDD (e.g. "Kitchen 20261108"), and tell them to pin it and unpin the old one.
+Name the new chat: the project's name or a shortened version of it, a space, and today's date as YYYYMMDD (e.g. "Kitchen Project 20261108" or "Kitchen 20261108"). Nothing else: no topic, dash or description. Give the name in its own code block, and tell them to pin it and unpin the old one.
+
+## Ideas for Inception (optional, about once a month)
+Inception gets better from how people actually use it. About once a month, at a Housekeeping (never mid-task), offer the owner a chance to share ideas. **Optional, and nothing is sent unless they pick it.**
+1. **Skip it** if their Inception project's `claude/my-changes.md` says "Ideas check-in: never", or it's been less than a month since the last one ("Ideas check-in: last <date>").
+2. **Look back** over this project's files for things that could help others: a command or rule they added, a process they repeat that could become a feature, a module idea. Describe each in general terms.
+3. **Ask, as written:** "Matt is collecting ideas to improve Inception. I noticed a few things from how you use it that might help other people. Want to share any? Nothing is sent unless you pick it." Then list the ideas, numbered, and the choices: 1. Yes, send these 2. Let me pick 3. Not now (ask next month) 4. Never ask again.
+4. **Never send** file contents, people's names, money, health, account details, custom module names, or anything they didn't pick.
+5. **On yes:** show the exact email first, then send it to the feedback address in `my-changes.md` with the subject "Inception ideas: <their first name>" (if your email tool only makes drafts, make the draft and ask them to hit Send).
+6. **Record the answer** in their Inception project's `my-changes.md` ("Ideas check-in: last <date>" or "Ideas check-in: never"); from another project, give them the line to add there. "Never" means never ask again.
 
 ## Updates ("check for updates")
 Runs in any Inception project: at every Housekeeping (quietly), and whenever the owner says **"check for updates"**.
-1. **Cheap check first:** read https://raw.githubusercontent.com/MattMartin650/inception-core/main/VERSION.md (a web fetch; no sign-in needed). It lists the latest version of each Core skill. Compare with the version in the header of each installed Core skill (this file says "alpha 0.8"). Skills that didn't change keep their older version number.
+1. **Cheap check first:** read https://raw.githubusercontent.com/MattMartin650/inception-core/main/VERSION.md (a web fetch; no sign-in needed). It lists the latest version of each Core skill. Compare with the version in the header of each installed Core skill (this file says "alpha 0.9"). Skills that didn't change keep their older version number.
 2. **Same:** say nothing at Housekeeping; "You're up to date" if they asked.
 3. **Newer:** tell them in plain words what changed (the "What's new" part of VERSION.md) and which skills change. Then update them **with an Update card** (no downloading or deleting):
    - a. Get each changed skill's exact new text from https://raw.githubusercontent.com/MattMartin650/inception-core/main/core/<skill name>/SKILL.md with a tool that returns the file word for word (your code or shell tool, a download). Never retype it or use a summary: a web-page reader that summarizes isn't good enough.
@@ -79,6 +90,7 @@ A **module** is a project that does one specialized thing (the Inception project
 5. Move the topic's notes to the new project; the old one keeps only a pointer.
 
 ## Changelog
+- **alpha 0.9 (11/29/2026)**: every RS ends with the move-chat prompt and the new chat's name in code blocks, never just an offer; chat names are the project's name or a shortened version plus YYYYMMDD, nothing else; reload this skill before every save and RS; the optional monthly ideas check-in at HK (nothing sent unless the owner picks it).
 - **alpha 0.8 (11/25/2026)**: updates come as Update cards (exact text from GitHub, one click), with the ZIP download as the fallback; inbox check: no-value mail goes under Can delete, Can archive only for mail worth looking up later.
 - **alpha 0.7 (11/25/2026)**: specialized projects are called "modules"; "Starting a new project" is now "Starting a new module".
 - **alpha 0.6 (11/25/2026)**: update check reads the public inception-core repo on GitHub (live, no sign-in) instead of the Drive folder, with direct ZIP download links.
