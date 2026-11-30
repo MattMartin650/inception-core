@@ -5,7 +5,7 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 
 # Inception: Saving Between Chats (Core)
 
-**Core skill, Inception alpha 0.9 (11/29/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
+**Core skill, Inception alpha 1.1 (11/30/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
 
 **Where this applies:** only in projects whose instructions say "Part of Inception".
 
@@ -46,7 +46,7 @@ When the chat has been compressed, the next save rebuilds from the real earlier 
 - **CE** (Check Email): just the inbox check, any time, without the rest of Housekeeping.
 - **WU** (Wrap Up): the short close before stopping: finish or note anything half-done, save if needed, close tabs, a few-line report.
 
-**The inbox check** (HK and CE; skip if the manual names no email label or inbox): search for this project's mail and give three lists, emails lettered under each, one line each (sender | subject | why, with a link): **Can delete** (promos, pitches, expired notices, and anything with no value later: routine notifications, reminders, birthday notices; flag phishing), **Can archive** (only mail they might look up later: receipts, statements, decisions, real correspondence), **Needs you** (real people waiting, deadlines, action required). **Before writing the Can archive list, pull their email label list** and name the exact label(s) each email gets; plain archive with no label only when no label fits. They answer per email ("2a delete, rest of 3 archive"). Unsure whether they'd ever look it up: archive. Nothing deleted or archived before their OK.
+**The inbox check** (HK and CE; skip if the manual names no email label or inbox): search for this project's mail and give three lists, emails lettered under each, one line each (sender | subject | why, with a link): **Can delete** (promos, pitches, expired notices, and anything with no value later: routine notifications, reminders, birthday notices; flag phishing), **Can archive** (only mail they might look up later: receipts, statements, decisions, real correspondence; **replies first:** if an email needs a reply or a short one would be polite (a real person answered, helped or asked something), flag it with a suggested reply for their OK, and archive it only after the reply is handled or they say skip), **Needs you** (real people waiting, deadlines, action required). **Before writing the Can archive list, pull their email label list** and name the exact label(s) each email gets; plain archive with no label only when no label fits. They answer per email ("2a delete, rest of 3 archive"). Unsure whether they'd ever look it up: archive. Nothing deleted or archived before their OK.
 
 ## Moving to a new chat ("move chat")
 Only after the chat has compressed, or when a very long chat switches topics; at most once a day. Save first, then give a starting prompt in a code block:
@@ -58,7 +58,7 @@ Today: <items>
 Later: <items>
 Rules added this chat: <rules, or "none">
 ```
-Name the new chat: the project's name or a shortened version of it, a space, and today's date as YYYYMMDD (e.g. "Kitchen Project 20261108" or "Kitchen 20261108"). Nothing else: no topic, dash or description. Give the name in its own code block, and tell them to pin it and unpin the old one.
+Name the new chat: the project's name or a shortened version of it, a space, and today's date as YYYYMMDD (e.g. "Kitchen Project 20261108" or "Kitchen 20261108"). Nothing else: no topic, dash or description, except " V2", " V3" for a later chat started the same day ("Kitchen 20261108 V2"). Give the name in its own code block, and tell them to pin it and unpin the old one.
 
 ## Ideas for Inception (optional, about once a month)
 Inception gets better from how people actually use it. About once a month, at a Housekeeping (never mid-task), offer the owner a chance to share ideas. **Optional, and nothing is sent unless they pick it.**
@@ -90,6 +90,7 @@ A **module** is a project that does one specialized thing (the Inception project
 5. Move the topic's notes to the new project; the old one keeps only a pointer.
 
 ## Changelog
+- **alpha 1.1 (11/30/2026)**: inbox check suggests replies before archiving mail that needs or deserves one; chat names may add " V2", " V3" for a later chat the same day.
 - **alpha 0.9 (11/29/2026)**: every RS ends with the move-chat prompt and the new chat's name in code blocks, never just an offer; chat names are the project's name or a shortened version plus YYYYMMDD, nothing else; reload this skill before every save and RS; the optional monthly ideas check-in at HK (nothing sent unless the owner picks it).
 - **alpha 0.8 (11/25/2026)**: updates come as Update cards (exact text from GitHub, one click), with the ZIP download as the fallback; inbox check: no-value mail goes under Can delete, Can archive only for mail worth looking up later.
 - **alpha 0.7 (11/25/2026)**: specialized projects are called "modules"; "Starting a new project" is now "Starting a new module".
