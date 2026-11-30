@@ -1,14 +1,15 @@
 # Inception version
 
-Latest: alpha 0.9 (11/29/2026)
+Latest: alpha 1.0 (11/30/2026)
 
 | Skill | Version | Download |
 |---|---|---|
-| inception-commands-style-core | 0.8 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-commands-style-core-0.8.zip |
+| inception-commands-style-core | 1.0 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-commands-style-core-1.0.zip |
 | inception-saving-core | 0.9 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-saving-core-0.9.zip |
 | inception-browser-core | 0.4 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-browser-core-0.4.zip |
 
 ## What's new
+- **1.0 (11/30/2026):** your Claude now offers to update your other projects on its own. When work in one module changes something another module relies on (a rename, a new rule, a decision), it lists the updates at the end of that work with its picks marked, and sends the ones you OK, so you don't have to remember to ask. To update from 0.9: an Update card for inception-commands-style-core (the other two don't change).
 - **0.9 (11/29/2026):** after a recovery save (RS), your Claude always hands you the starting message for a fresh chat and its name, instead of just offering; chat names are the project's name (or a shortened version) plus the date, nothing else; and an optional monthly "Ideas for Inception" check-in at Housekeeping, where you choose what (if anything) to share with Matt. To update from 0.8: an Update card for inception-saving-core (the other two don't change).
 - **0.8 (11/25/2026):** your Claude now installs and updates these skills for you: it shows a card for each one and you click Save or Update, with nothing to download or delete (the ZIPs below stay as a backup). Also: email with no value later is suggested for deleting, not archiving; commands are written the same way everywhere, with full names and when to use them; and two more examples of Claude trying another way before handing work back. To update from 0.7: inception-commands-style-core and inception-saving-core change.
 - **0.7 (11/25/2026):** each specialized project is now called a "module", and the Handbook adds starter modules, Windows steps for using Inception from your phone, and a one-page cheat sheet. To update from 0.6: swap inception-commands-style-core and inception-saving-core.

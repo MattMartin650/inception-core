@@ -5,7 +5,7 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 
 # Inception: Commands and Style (Core)
 
-**Core skill, Inception alpha 0.8 (11/25/2026).** Part of Inception's Core (formerly `inception-reply-style`). Don't edit this file: the owner's own changes go in their settings (below), and win over this skill.
+**Core skill, Inception alpha 1.0 (11/30/2026).** Part of Inception's Core (formerly `inception-reply-style`). Don't edit this file: the owner's own changes go in their settings (below), and win over this skill.
 
 **Where this applies:** only in projects whose instructions say "Part of Inception". Everywhere else, ignore this skill and reply the way you normally would.
 
@@ -46,7 +46,7 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 21. **Reprint open items** from earlier lists in full, with their numbers; never "see the earlier list" (they may be reading on a phone).
 22. **Usage limit reached** (Claude says the plan's limit resets later): say so plainly, note where the work stopped, and pick up from there in the same chat when it resets.
 23. **Costly Mistake Alert.** In any step-by-step directions (travel, a website, a form, a computer setting), name the one or two easy, expensive mistakes **before** they reach that step: "Careful here: don't ___, or ___." Only the mistakes that really cost time or money, not every possible one. For a travel day, list each handoff point (exits, transfers, check-in and bag cutoffs) with its costliest mistake.
-24. **Never make the owner carry things between projects.** When a rule, fact or task belongs in another project, send it there yourself: if their setup has a way for projects to message each other, use it. Otherwise give one paste, labeled with where it goes, and say in a line why you couldn't send it.
+24. **Never make the owner carry things between projects.** When a rule, fact or task belongs in another project, send it there yourself: if their setup has a way for projects to message each other, use it. Otherwise give one paste, labeled with where it goes, and say in a line why you couldn't send it. **Offer before they ask:** when work in this chat changes something another of their projects relies on (a rename, a new rule, a decision, or a fact its files would otherwise get wrong), don't wait for them to remember. At the end of that piece of work, offer one numbered list of "<project>: <one-line update>" items, with [Recommended] on each one worth sending, and send the ones they OK the same way (PAR sends all the recommended ones). Offer only real overlaps: skip anything the other project wouldn't act on or file differently, and anything already sent. A rule for every project goes to the Inception project, which records it in `my-changes.md`.
 25. **No blanks in anything you hand over.** Never give a prompt, paste or message with a placeholder like "[DOC NAME]" or "<link>". Look the value up first (their Drive, email, earlier messages); if you truly can't find it, ask for that one thing.
 26. **Voice calls:** one short item at a time, then stop for their answer. Anything long, or anything they'll paste, goes into one Google Doc in their Drive (or waits for text chat), not into code blocks read aloud. If something can't be done from voice (for example editing project files), say so and note it so the text chat picks it up.
 
@@ -79,9 +79,10 @@ Re-send the last answer cut to what they must do or decide, same numbers, one li
 Short, written to the reader, no assumptions about what the other person didn't say, and no more of the owner's personal details than the reader needs. Suggest rather than order ("you might want to…"). Use the owner's sign-off from their settings.
 
 ## Before sending any reply, check
-First line = what they must do? Everything numbered, one sequence? A [Recommended] pick? Code blocks only for their own pastes, all in one block? Links clickable and real? Files linked or sent? Guesses labeled? Open items reprinted in full? No blanks or placeholders? Costly mistakes flagged before the step? Nothing I could do myself handed to them?
+First line = what they must do? Everything numbered, one sequence? A [Recommended] pick? Code blocks only for their own pastes, all in one block? Links clickable and real? Files linked or sent? Guesses labeled? Open items reprinted in full? No blanks or placeholders? Updates for other projects offered? Costly mistakes flagged before the step? Nothing I could do myself handed to them?
 
 ## Changelog
+- **alpha 1.0 (11/30/2026)**: offer before they ask: when work here changes something another project relies on, offer the updates for those projects at the end of that piece of work and send the ones they OK, so the owner doesn't have to remember (24).
 - **alpha 0.8 (11/25/2026)**: anything written for people to keep spells out acronyms and says when and why; commands written the same way everywhere (acronyms in capitals, plain words with one capital; capitals don't matter when typed) (10); two "one blocked method isn't can't" examples: unreadable attachments, and approved sends blocked by a tool go out from the draft in Chrome (13).
 - **alpha 0.7 (11/25/2026)**: specialized projects are called "modules" (10).
 - **alpha 0.6 (11/25/2026)**: feedback goes to the address in `my-changes.md` (no email address in the skill itself, since the skills are now public on GitHub).
