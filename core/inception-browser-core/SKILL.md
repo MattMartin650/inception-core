@@ -5,12 +5,12 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 
 # Inception: Working in Chrome (Core)
 
-**Core skill, Inception alpha 0.4 (11/9/2026).** Part of Inception's Core (formerly `inception-browser`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
+**Core skill, Inception alpha 0.5 (12/1/2026).** Part of Inception's Core (formerly `inception-browser`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
 
 **Where this applies:** only in projects whose instructions say "Part of Inception".
 
 ## Before starting
-1. **Check their "How much Claude does" setting:** *Guide me* = give click paths, don't click; *Mix* = ask before working in Chrome; *Do it for me* = go ahead.
+1. **Check their Autopilot setting:** *Manual* = give click paths, don't click; *Co-Pilot* = go ahead for straightforward steps, hand back long digging with click paths; *Full Auto* = go ahead, and try every workaround before handing anything back. (Older setups say "How much Claude does": *Guide me* = Manual, *Mix* or *Do it for me* = Co-Pilot.)
 2. **Check Chrome is connected.** If not, stop and tell them: open the Claude extension's side panel and check it's signed in; if that fails, chrome://extensions → turn Claude off and on; last resort, restart Chrome. If they're away from the computer, see "From the phone" below.
 3. **Work in your own new tab.** Never use or close tabs they opened.
 4. **Close each tab you opened as soon as its job is done.** Keep one open only if they asked ("Tab"), it's waiting on them (a sign-in, a code, a review before submit), or they said to leave it; say in one line what you left open. A tab that slipped out of your tab group: find it with a screenshot, confirm it's yours, close it with Ctrl+W (Cmd+W on a Mac).
@@ -45,6 +45,7 @@ Claude's safety check may block a change in a website (editing a record, approvi
 Submit, send, pay, buy, delete: show exactly what will happen and get their OK first.
 
 ## Changelog
+- **alpha 0.5 (12/1/2026)**: follows the Autopilot setting (Full Auto, Co-Pilot, Manual).
 - **alpha 0.4 (11/9/2026)**: follows the "How much Claude does" setting; Sheet backups go to Drive → Inception → Backups.
 - **alpha 0.3 (11/9/2026)**: renamed from `inception-browser`. Added editing a Google Sheet safely.
 - **alpha 0.1 (11/8/2026)**: first version.

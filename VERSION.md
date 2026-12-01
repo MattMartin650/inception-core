@@ -1,14 +1,15 @@
 # Inception version
 
-Latest: alpha 1.2 (11/30/2026)
+Latest: alpha 1.3 (12/1/2026)
 
 | Skill | Version | Download |
 |---|---|---|
-| inception-commands-style-core | 1.2 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-commands-style-core-1.2.zip |
+| inception-commands-style-core | 1.3 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-commands-style-core-1.3.zip |
 | inception-saving-core | 1.2 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-saving-core-1.2.zip |
-| inception-browser-core | 0.4 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-browser-core-0.4.zip |
+| inception-browser-core | 0.5 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-browser-core-0.5.zip |
 
 ## What's new
+- **1.3 (12/1/2026):** a new setting, Autopilot, decides how much your Claude does before handing anything to you: Full Auto (FA) tries every tool and workaround first and hands you only what truly needs you (uses the most of your plan); Co-Pilot (CP, the default) does the straightforward work and hands back long digging with exact click paths; Manual (Man) explains and you click (uses the least). Type FA, CP or Man to switch for one chat. It replaces "How much Claude does" (Do it for me and Mix become Co-Pilot, Guide me becomes Manual), and Low Usage (LU) drops it one level. To update from 1.2: Update cards for inception-commands-style-core and inception-browser-core, and change the first line of your "Inception settings" block to "Autopilot: Co-Pilot" (or FA or Man).
 - **1.2 (11/30/2026):** a recovery save (RS) is now five numbered steps and isn't finished until your Claude hands you the next chat's starting message and name; you can move to a new chat as often as you need (no once-a-day limit), and a second chat on the same day is named with "_v2" (for example "Kitchen 20261130_v2"); when something fails twice, your Claude stops and figures out why instead of guessing, tells you the risk before you act, and never hands you something it already saw was broken; your project files point to the skills instead of copying their rules; a list other projects need (like an inventory) lives in one shared Google Sheet; and guidance on which effort level to use. To update from 1.1: Update cards for inception-commands-style-core and inception-saving-core.
 - **1.1 (11/30/2026):** the email check now suggests a reply before archiving mail that needs or deserves one (a real person answered, helped or asked something); bank-linking connectors are used only in your money module, since a chat that reads bank data may not be able to save afterward; and a second chat started the same day can add " V2" to its name. To update from 1.0: Update cards for inception-commands-style-core and inception-saving-core.
 - **1.0 (11/30/2026):** your Claude now offers to update your other projects on its own. When work in one module changes something another module relies on (a rename, a new rule, a decision), it lists the updates at the end of that work with its picks marked, and sends the ones you OK, so you don't have to remember to ask. To update from 0.9: an Update card for inception-commands-style-core (the other two don't change).
