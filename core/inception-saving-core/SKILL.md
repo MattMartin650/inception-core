@@ -5,7 +5,7 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 
 # Inception: Saving Between Chats (Core)
 
-**Core skill, Inception alpha 1.1 (11/30/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
+**Core skill, Inception alpha 1.2 (11/30/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
 
 **Where this applies:** only in projects whose instructions say "Part of Inception".
 
@@ -14,6 +14,7 @@ Claude doesn't remember between chats, and long chats get compressed. **The proj
 
 ## Each project's files
 - **`claude/manual.md`**: what this project is for, its rules, people, accounts and where things live. Read it in full at the start of every chat. **Keep it short (about two pages):** it's read every chat, so history goes to the decisions file and finished work leaves the to-do. Suggest trimming when it grows past that.
+- **Don't copy skill rules into the manual.** For anything a skill already covers (saving, RS, moving chats, chat names, inbox lists, commands), the manual says one line, e.g. "RS: see the saving skills". Copies drift out of date when the skill changes.
 - **`claude/todo.md`**: open items only, each numbered `#N` with a priority: **P1** urgent (a date within about a week, money or a legal date at stake), **P2** this month, **P3** later. Put any due date up front: `#12 P1 (due 11/20) Send the appeal letter`. Ask before adding an item.
   - **Numbers are stable labels:** a new item takes the next number; never renumber unless the owner says so, and never reuse an old number.
   - **Each item stands on its own:** what, why, next step.
@@ -21,6 +22,7 @@ Claude doesn't remember between chats, and long chats get compressed. **The proj
   - Re-check P1/P2/P3 at every save (a due date coming closer moves an item up).
 - **`claude/decisions.md`**: decisions and answers, dated and attributed ("(Sam, 11/8)").
 - Small projects can keep everything in `manual.md`.
+- **Shared lists:** a list other projects need too (an inventory, gift lists, an account list) lives in a shared Google Sheet, named with its link in the owner's project list, not only in this project's files. Other projects read it; this project keeps it current.
 - **The Inception project itself** (the home project): `claude/my-changes.md` is its manual. It holds the owner's settings, project list, rules and change log.
 
 ## Starting a chat
@@ -32,13 +34,19 @@ Read `manual.md` in full and the to-do. Ask what they want to work on. Don't pit
 - **Facts, not guesses:** write only what people actually said or did, attributed. A useful inference is labeled "Assumption (Claude, from context): …".
 - **No silent deletions:** mark replaced rules "(replaced <date>)"; log removals in the decisions file.
 - **Backups, once a day before the first rewrite of a file:** save an exact copy as `claude/backups/YYMMDD_<file>.md` in the same project. Copy the file as-is (upload it from a file if your tools allow); never retype it from memory. Keep 7 days.
-- **Never store** passwords, full card or account numbers (last 4 digits only), or ID numbers.
+- **Never store** passwords, full card or account numbers (last 4 digits only), or government ID numbers. (Other numbers the owner wants kept, like a member ID, are their call.)
 - **Saving fails** (no way to write project files): say so at once, give them the text to keep, and suggest a feedback note. Never say "Saved" unless the file was written.
+- **Reload this skill before every save and RS**, even mid-chat or after the chat was compressed. Never work from a summary of these steps: a compressed summary drops details.
 
-## After the chat compresses: "RS" (recovery save)
-When the chat has been compressed, the next save rebuilds from the real earlier messages (search this chat's history), not from the summary. The owner can trigger it with **"RS"**. **Every RS ends with the move, without being asked:** the starting prompt in a code block and the new chat's name in its own code block (see "Moving to a new chat"), plus "pin it, unpin the old one". Never just an offer to move. Skip only if the project already moved chats today (say so) or the owner said they're wrapping up.
+## "RS" (recovery save)
+Use after the chat has been compressed, or whenever the owner says **"RS"**. Do every step, in order, in one reply:
+1. **Reload this skill** (and the owner's saving layer, if they have one).
+2. **Rebuild from the real messages:** search this chat's history for what happened since the last save. Never save from the compressed summary.
+3. **Save** (backups first, read and merge, as in "Saving").
+4. **The starting prompt** for the next chat, in a code block (see "Moving to a new chat").
+5. **The new chat's name**, in its own code block, with "Pin it, unpin the old one."
 
-**Reload this skill before every save and RS**, even mid-chat or after the chat was compressed. Never work from a summary of these steps: a compressed summary drops details.
+**RS isn't finished until steps 4 and 5 are in the reply.** Never just offer to move. The only skip: the owner said they're wrapping up for the day.
 
 ## The cleanup commands
 - **LE** (Loose Ends): a numbered list of what's still open: for the owner, waiting on others, not yet saved. Changes nothing. Starts with a **TLDR** (what they must do), then **Details**, numbered straight through.
@@ -49,7 +57,7 @@ When the chat has been compressed, the next save rebuilds from the real earlier 
 **The inbox check** (HK and CE; skip if the manual names no email label or inbox): search for this project's mail and give three lists, emails lettered under each, one line each (sender | subject | why, with a link): **Can delete** (promos, pitches, expired notices, and anything with no value later: routine notifications, reminders, birthday notices; flag phishing), **Can archive** (only mail they might look up later: receipts, statements, decisions, real correspondence; **replies first:** if an email needs a reply or a short one would be polite (a real person answered, helped or asked something), flag it with a suggested reply for their OK, and archive it only after the reply is handled or they say skip), **Needs you** (real people waiting, deadlines, action required). **Before writing the Can archive list, pull their email label list** and name the exact label(s) each email gets; plain archive with no label only when no label fits. They answer per email ("2a delete, rest of 3 archive"). Unsure whether they'd ever look it up: archive. Nothing deleted or archived before their OK.
 
 ## Moving to a new chat ("move chat")
-Only after the chat has compressed, or when a very long chat switches topics; at most once a day. Save first, then give a starting prompt in a code block:
+Move after the chat has compressed, when a very long chat switches topics, or at the end of every RS. There's no daily limit. A new day, a skill update or changed files alone aren't reasons to move (reload the skill instead). Save first, then give a starting prompt in a code block:
 ```
 Continuing <project>. Read claude/manual.md in full first. Files updated <date time>.
 First thing: <one action>
@@ -58,7 +66,7 @@ Today: <items>
 Later: <items>
 Rules added this chat: <rules, or "none">
 ```
-Name the new chat: the project's name or a shortened version of it, a space, and today's date as YYYYMMDD (e.g. "Kitchen Project 20261108" or "Kitchen 20261108"). Nothing else: no topic, dash or description, except " V2", " V3" for a later chat started the same day ("Kitchen 20261108 V2"). Give the name in its own code block, and tell them to pin it and unpin the old one.
+**Name the new chat:** the project's name or a shortened version of it, a space, and today's date as YYYYMMDD (e.g. "Kitchen Project 20261108" or "Kitchen 20261108"). A later chat started the same day adds "_v2", "_v3" with no space ("Kitchen 20261108_v2"). Nothing else: no topic, dash or description. Give the name in its own code block, and tell them to pin it and unpin the old one.
 
 ## Ideas for Inception (optional, about once a month)
 Inception gets better from how people actually use it. About once a month, at a Housekeeping (never mid-task), offer the owner a chance to share ideas. **Optional, and nothing is sent unless they pick it.**
@@ -71,7 +79,7 @@ Inception gets better from how people actually use it. About once a month, at a 
 
 ## Updates ("check for updates")
 Runs in any Inception project: at every Housekeeping (quietly), and whenever the owner says **"check for updates"**.
-1. **Cheap check first:** read https://raw.githubusercontent.com/MattMartin650/inception-core/main/VERSION.md (a web fetch; no sign-in needed). It lists the latest version of each Core skill. Compare with the version in the header of each installed Core skill (this file says "alpha 0.9"). Skills that didn't change keep their older version number.
+1. **Cheap check first:** read https://raw.githubusercontent.com/MattMartin650/inception-core/main/VERSION.md (a web fetch; no sign-in needed). It lists the latest version of each Core skill. Compare with the version in the header of each installed Core skill (the "Core skill, Inception alpha …" line at the top of each one). Skills that didn't change keep their older version number.
 2. **Same:** say nothing at Housekeeping; "You're up to date" if they asked.
 3. **Newer:** tell them in plain words what changed (the "What's new" part of VERSION.md) and which skills change. Then update them **with an Update card** (no downloading or deleting):
    - a. Get each changed skill's exact new text from https://raw.githubusercontent.com/MattMartin650/inception-core/main/core/<skill name>/SKILL.md with a tool that returns the file word for word (your code or shell tool, a download). Never retype it or use a summary: a web-page reader that summarizes isn't good enough.
@@ -90,6 +98,7 @@ A **module** is a project that does one specialized thing (the Inception project
 5. Move the topic's notes to the new project; the old one keeps only a pointer.
 
 ## Changelog
+- **alpha 1.2 (11/30/2026)**: RS is a numbered list of five steps and isn't finished until the new chat's prompt and name are in the reply; no daily limit on moving chats; later same-day chats are named "_v2", "_v3"; manuals point to skills instead of copying their rules; shared lists live in a shared Sheet; the update check no longer names a version in its own text.
 - **alpha 1.1 (11/30/2026)**: inbox check suggests replies before archiving mail that needs or deserves one; chat names may add " V2", " V3" for a later chat the same day.
 - **alpha 0.9 (11/29/2026)**: every RS ends with the move-chat prompt and the new chat's name in code blocks, never just an offer; chat names are the project's name or a shortened version plus YYYYMMDD, nothing else; reload this skill before every save and RS; the optional monthly ideas check-in at HK (nothing sent unless the owner picks it).
 - **alpha 0.8 (11/25/2026)**: updates come as Update cards (exact text from GitHub, one click), with the ZIP download as the fallback; inbox check: no-value mail goes under Can delete, Can archive only for mail worth looking up later.
