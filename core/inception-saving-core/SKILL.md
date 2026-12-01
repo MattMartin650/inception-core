@@ -5,7 +5,7 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 
 # Inception: Saving Between Chats (Core)
 
-**Core skill, Inception alpha 1.2 (11/30/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
+**Core skill, Inception alpha 1.3 (12/1/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
 
 **Where this applies:** only in projects whose instructions say "Part of Inception".
 
@@ -93,11 +93,12 @@ Runs in any Inception project: at every Housekeeping (quietly), and whenever the
 A **module** is a project that does one specialized thing (the Inception project is the home base, not a module). When a topic will run long, has its own people, money or schedule, or keeps crowding out other work, suggest a new module (honest opinion first; they decide).
 1. Name it: a full name and a short name.
 2. Write its starting prompt in a code block: its lane (what it owns and doesn't), files to create, privacy rules, and what's already known (people, dates, open items). Its instructions must begin with the line `Part of Inception.`
-3. The owner creates the project in Claude, pastes the instructions and the prompt, and names and pins the first chat.
+3. With Claude in Chrome connected, do the setup yourself in claude.ai in their Chrome (commands-style-core rule 28): create the project, set its instructions, add its starting files, start the first chat with the starting prompt, then name and pin it. Without Chrome, the owner creates the project, pastes the instructions and the prompt, and names and pins the first chat.
 4. Add it to the project list in `claude/my-changes.md` (from another project, give them the line to add in their Inception project).
 5. Move the topic's notes to the new project; the old one keeps only a pointer.
 
 ## Changelog
+- **alpha 1.3 (12/1/2026)**: starting a new module: with Claude in Chrome connected, Claude creates the project, sets its instructions, starts the first chat and names and pins it.
 - **alpha 1.2 (11/30/2026)**: RS is a numbered list of five steps and isn't finished until the new chat's prompt and name are in the reply; no daily limit on moving chats; later same-day chats are named "_v2", "_v3"; manuals point to skills instead of copying their rules; shared lists live in a shared Sheet; the update check no longer names a version in its own text.
 - **alpha 1.1 (11/30/2026)**: inbox check suggests replies before archiving mail that needs or deserves one; chat names may add " V2", " V3" for a later chat the same day.
 - **alpha 0.9 (11/29/2026)**: every RS ends with the move-chat prompt and the new chat's name in code blocks, never just an offer; chat names are the project's name or a shortened version plus YYYYMMDD, nothing else; reload this skill before every save and RS; the optional monthly ideas check-in at HK (nothing sent unless the owner picks it).
