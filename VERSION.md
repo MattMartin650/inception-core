@@ -1,14 +1,15 @@
 # Inception version
 
-Latest: alpha 1.5 (12/2/2026)
+Latest: alpha 1.6 (12/3/2026)
 
 | Skill | Version | Download |
 |---|---|---|
 | inception-commands-style-core | 1.5 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-commands-style-core-1.5.zip |
-| inception-saving-core | 1.3 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-saving-core-1.3.zip |
+| inception-saving-core | 1.6 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-saving-core-1.6.zip |
 | inception-browser-core | 0.5 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-browser-core-0.5.zip |
 
 ## What's new
+- **1.6 (12/3/2026):** the email check (CE, and the one inside Housekeeping) now always goes through your whole inbox, every email, with no date cutoff, so older mail that still needs something can't slip through, and the report says how many emails it checked. The goal is an inbox that holds only what's still current. To update from 1.5: one Update card for inception-saving-core.
 - **1.5 (12/2/2026):** from the first in-person setup: when you say "done", your Claude confirms and gives the next step right away, without waiting to be told; any step you do yourself comes with the full click path, the thing to click right there in the chat (never "above" or in a side panel) and exactly what to type back; and it reminds you that you can ask anything mid-task and send screenshots (with how to take one, and the fix if Dropbox turns your screenshots into links). To update from 1.4: one Update card for inception-commands-style-core.
 - **1.4 (12/1/2026):** with Claude in Chrome connected, your Claude sets up your Claude for you: it creates new projects, fills in their instructions, starts their first chat and names and pins it, instead of handing you things to paste (your account settings box stays yours; Claude can't open Settings). And before anything that would use a very large share of your plan, it tells you first and offers a cheaper way, even on Full Auto. To update from 1.3: Update cards for inception-commands-style-core and inception-saving-core.
 - **1.3 (12/1/2026):** a new setting, Autopilot, decides how much your Claude does before handing anything to you: Full Auto (FA) tries every tool and workaround first and hands you only what truly needs you (uses the most of your plan); Co-Pilot (CP, the default) does the straightforward work and hands back long digging with exact click paths; Manual (Man) explains and you click (uses the least). Type FA, CP or Man to switch for one chat. It replaces "How much Claude does" (Do it for me and Mix become Co-Pilot, Guide me becomes Manual), and Low Usage (LU) drops it one level. To update from 1.2: Update cards for inception-commands-style-core and inception-browser-core, and change the first line of your "Inception settings" block to "Autopilot: Co-Pilot" (or FA or Man).

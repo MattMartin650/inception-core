@@ -5,7 +5,7 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 
 # Inception: Saving Between Chats (Core)
 
-**Core skill, Inception alpha 1.3 (12/1/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
+**Core skill, Inception alpha 1.6 (12/3/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
 
 **Where this applies:** only in projects whose instructions say "Part of Inception".
 
@@ -54,7 +54,7 @@ Use after the chat has been compressed, or whenever the owner says **"RS"**. Do 
 - **CE** (Check Email): just the inbox check, any time, without the rest of Housekeeping.
 - **WU** (Wrap Up): the short close before stopping: finish or note anything half-done, save if needed, close tabs, a few-line report.
 
-**The inbox check** (HK and CE; skip if the manual names no email label or inbox): search for this project's mail and give three lists, emails lettered under each, one line each (sender | subject | why, with a link): **Can delete** (promos, pitches, expired notices, and anything with no value later: routine notifications, reminders, birthday notices; flag phishing), **Can archive** (only mail they might look up later: receipts, statements, decisions, real correspondence; **replies first:** if an email needs a reply or a short one would be polite (a real person answered, helped or asked something), flag it with a suggested reply for their OK, and archive it only after the reply is handled or they say skip), **Needs you** (real people waiting, deadlines, action required). **Before writing the Can archive list, pull their email label list** and name the exact label(s) each email gets; plain archive with no label only when no label fits. They answer per email ("2a delete, rest of 3 archive"). Unsure whether they'd ever look it up: archive. Nothing deleted or archived before their OK.
+**The inbox check** (HK and CE; skip if the manual names no email label or inbox): search **the whole inbox for this project's mail, every thread, with no date limit** (never only mail since a date or since the last check: the goal is an inbox that holds only what's still current, and older unfinished mail is exactly what gets forgotten; page through every result until none are left, and say in the report how many threads you checked) and give three lists, emails lettered under each, one line each (sender | subject | why, with a link): **Can delete** (promos, pitches, expired notices, and anything with no value later: routine notifications, reminders, birthday notices; flag phishing), **Can archive** (only mail they might look up later: receipts, statements, decisions, real correspondence; **replies first:** if an email needs a reply or a short one would be polite (a real person answered, helped or asked something), flag it with a suggested reply for their OK, and archive it only after the reply is handled or they say skip), **Needs you** (real people waiting, deadlines, action required). **Before writing the Can archive list, pull their email label list** and name the exact label(s) each email gets; plain archive with no label only when no label fits. They answer per email ("2a delete, rest of 3 archive"). Unsure whether they'd ever look it up: archive. Nothing deleted or archived before their OK.
 
 ## Moving to a new chat ("move chat")
 Move after the chat has compressed, when a very long chat switches topics, or at the end of every RS. There's no daily limit. A new day, a skill update or changed files alone aren't reasons to move (reload the skill instead). Save first, then give a starting prompt in a code block:
@@ -98,6 +98,7 @@ A **module** is a project that does one specialized thing (the Inception project
 5. Move the topic's notes to the new project; the old one keeps only a pointer.
 
 ## Changelog
+- **alpha 1.6 (12/3/2026)**: the inbox check (HK and CE) always covers the whole inbox, every thread, with no date limit, and the report says how many threads were checked.
 - **alpha 1.3 (12/1/2026)**: starting a new module: with Claude in Chrome connected, Claude creates the project, sets its instructions, starts the first chat and names and pins it.
 - **alpha 1.2 (11/30/2026)**: RS is a numbered list of five steps and isn't finished until the new chat's prompt and name are in the reply; no daily limit on moving chats; later same-day chats are named "_v2", "_v3"; manuals point to skills instead of copying their rules; shared lists live in a shared Sheet; the update check no longer names a version in its own text.
 - **alpha 1.1 (11/30/2026)**: inbox check suggests replies before archiving mail that needs or deserves one; chat names may add " V2", " V3" for a later chat the same day.
