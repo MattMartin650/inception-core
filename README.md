@@ -11,3 +11,7 @@ Released Core skills for Inception, a way to set up Claude so it runs real parts
 - `core/` – the skills as plain text. Your Claude reads these to install and update the skills for you with one click.
 
 Changes are made in a separate master copy and released here.
+
+## License
+
+Inception Core is © 2026 Matt Martin, licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see `LICENSE`). Free for personal use and internal use at your own job, with credit; ask before using it in paid consulting or a product. Contributions are accepted under the same license.
