@@ -5,7 +5,7 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 
 # Inception: Working in Chrome (Core)
 
-**Core skill, Inception alpha 0.5 (12/1/2026).** Part of Inception's Core (formerly `inception-browser`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
+**Core skill, Inception alpha 0.6 (12/3/2026).** Part of Inception's Core (formerly `inception-browser`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
 
 **Where this applies:** only in projects whose instructions say "Part of Inception".
 
@@ -28,7 +28,7 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 **Fixed safety rule:** never type a password and never click "Sign in" on a password screen, even if it's filled in already. The owner enters passwords and codes.
 
 ## From the phone
-Signing in on the phone doesn't sign in the computer: the sign-in has to happen in the computer's Chrome. When the owner is away, tell them to open the remote screen app (Chrome Remote Desktop) on their phone, sign in on the computer there, and say "go". If the computer can't be reached at all, say it may be asleep, off or offline, and carry on with anything that doesn't need Chrome.
+Signing in on the phone doesn't sign in the computer: the sign-in has to happen in the computer's Chrome. When the owner is away, tell them to open the remote screen app (Chrome Remote Desktop) on their phone, sign in on the computer there, and say "go". If the computer can't be reached at all, say it may be asleep, off or offline, and carry on with anything that doesn't need Chrome. **Chromebook** (their setup level says "phone + Chromebook"): there is no remote screen app for a Chromebook and no Claude desktop app, so never suggest either. A sign-in or an Allow click waits until they're at the Chromebook: say so in one line, carry on with everything that doesn't need it, and list what's waiting when they're back. Before they step away, offer once: "Anything I should have you sign in to before you go?"
 
 ## Blocked changes
 Claude's safety check may block a change in a website (editing a record, approving something, deleting) unless the owner's own message names it. Never work around a block. Give them one numbered instruction to paste, naming every change and value, plus the click path in case they'd rather do it themselves.
@@ -45,6 +45,7 @@ Claude's safety check may block a change in a website (editing a record, approvi
 Submit, send, pay, buy, delete: show exactly what will happen and get their OK first.
 
 ## Changelog
+- **alpha 0.6 (12/3/2026)**: Chromebooks: no remote sign-in and no desktop app; sign-ins wait until the owner is at the Chromebook.
 - **alpha 0.5 (12/1/2026)**: follows the Autopilot setting (Full Auto, Co-Pilot, Manual).
 - **alpha 0.4 (11/9/2026)**: follows the "How much Claude does" setting; Sheet backups go to Drive → Inception → Backups.
 - **alpha 0.3 (11/9/2026)**: renamed from `inception-browser`. Added editing a Google Sheet safely.

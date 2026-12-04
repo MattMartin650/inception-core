@@ -1,14 +1,15 @@
 # Inception version
 
-Latest: alpha 1.7 (12/3/2026)
+Latest: alpha 1.8 (12/3/2026)
 
 | Skill | Version | Download |
 |---|---|---|
-| inception-commands-style-core | 1.7 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-commands-style-core-1.7.zip |
+| inception-commands-style-core | 1.8 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-commands-style-core-1.8.zip |
 | inception-saving-core | 1.6 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-saving-core-1.6.zip |
-| inception-browser-core | 0.5 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-browser-core-0.5.zip |
+| inception-browser-core | 0.6 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-browser-core-0.6.zip |
 
 ## What's new
+- **1.8 (12/3/2026):** Chromebooks are supported. There's no Claude desktop app for a Chromebook, so you use claude.ai in Chrome with the Claude in Chrome extension. Two limits: you can't sign in to the Chromebook from your phone, and website work happens while you're at the Chromebook. Your Claude now knows this: it gives the Chromebook screenshot keys and never sends you to an app or remote screen you don't have. To update from 1.7: Update cards for inception-commands-style-core and inception-browser-core.
 - **1.7 (12/3/2026):** seven working habits from Matt's own setup, now for everyone: your Claude does what you ask now instead of suggesting later; keeps solving a problem instead of offering a shortcut while real fixes are left; lists the knock-on effects before proposing any change; checks whether a to-do is still needed before raising it; keeps your calendar tidy (times on the quarter hour, placeholders until the real invite, "To do:" items with an optional evening check); names downloaded files YYMMDD_What_it_is; books scheduler links once you paste the link; and emails open with a greeting and a line of context. To update from 1.6: one Update card for inception-commands-style-core.
 - **1.6 (12/3/2026):** the email check (CE, and the one inside Housekeeping) now always goes through your whole inbox, every email, with no date cutoff, so older mail that still needs something can't slip through, and the report says how many emails it checked. The goal is an inbox that holds only what's still current. To update from 1.5: one Update card for inception-saving-core.
 - **1.5 (12/2/2026):** from the first in-person setup: when you say "done", your Claude confirms and gives the next step right away, without waiting to be told; any step you do yourself comes with the full click path, the thing to click right there in the chat (never "above" or in a side panel) and exactly what to type back; and it reminds you that you can ask anything mid-task and send screenshots (with how to take one, and the fix if Dropbox turns your screenshots into links). To update from 1.4: one Update card for inception-commands-style-core.
