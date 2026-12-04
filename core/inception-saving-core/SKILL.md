@@ -5,7 +5,7 @@ description: Use only in Claude projects whose instructions say "Part of Incepti
 
 # Inception: Saving Between Chats (Core)
 
-**Core skill, Inception alpha 1.6 (12/3/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
+**Core skill, Inception alpha 1.9 (12/4/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
 
 **Where this applies:** only in projects whose instructions say "Part of Inception".
 
@@ -39,14 +39,14 @@ Read `manual.md` in full and the to-do. Ask what they want to work on. Don't pit
 - **Reload this skill before every save and RS**, even mid-chat or after the chat was compressed. Never work from a summary of these steps: a compressed summary drops details.
 
 ## "RS" (recovery save)
-Use after the chat has been compressed, or whenever the owner says **"RS"**. Do every step, in order, in one reply:
+**Run it on your own** as soon as you see this chat was compressed (a summary of earlier messages has replaced them): new owners can't tell when that happened and won't know the word. Tell them in one line: "This chat got long, so I ran a recovery save (RS) and moved you to a fresh chat." Also run it whenever the owner says **"RS"**. Do every step, in order, in one reply:
 1. **Reload this skill** (and the owner's saving layer, if they have one).
 2. **Rebuild from the real messages:** search this chat's history for what happened since the last save. Never save from the compressed summary.
 3. **Save** (backups first, read and merge, as in "Saving").
-4. **The starting prompt** for the next chat, in a code block (see "Moving to a new chat").
-5. **The new chat's name**, in its own code block, with "Pin it, unpin the old one."
+4. **Move to the new chat yourself** (see "Moving to a new chat"): with Claude in Chrome connected, start the new chat, send the starting prompt, name it, pin it and unpin the old one, then give the owner the link.
+5. **Fallback only if a Chrome step fails** (or Chrome isn't connected): the starting prompt in a code block and the new chat's name in its own code block, with "Pin it, unpin the old one." Say which step stopped and why.
 
-**RS isn't finished until steps 4 and 5 are in the reply.** Never just offer to move. The only skip: the owner said they're wrapping up for the day.
+**RS isn't finished until the move is done, or the fallback code blocks are in the reply.** Never just offer to move. The only skip: the owner said they're wrapping up for the day.
 
 ## The cleanup commands
 - **LE** (Loose Ends): a numbered list of what's still open: for the owner, waiting on others, not yet saved. Changes nothing. Starts with a **TLDR** (what they must do), then **Details**, numbered straight through.
@@ -66,7 +66,8 @@ Today: <items>
 Later: <items>
 Rules added this chat: <rules, or "none">
 ```
-**Name the new chat:** the project's name or a shortened version of it, a space, and today's date as YYYYMMDD (e.g. "Kitchen Project 20261108" or "Kitchen 20261108"). A later chat started the same day adds "_v2", "_v3" with no space ("Kitchen 20261108_v2"). Nothing else: no topic, dash or description. Give the name in its own code block, and tell them to pin it and unpin the old one.
+**Name the new chat:** the project's name or a shortened version of it, a space, and today's date as YYYYMMDD (e.g. "Kitchen Project 20261108" or "Kitchen 20261108"). A later chat started the same day adds "_v2", "_v3" with no space ("Kitchen 20261108_v2"). Nothing else: no topic, dash or description. 
+**Claude makes the move itself** (with Claude in Chrome connected; don't hand the owner the steps). In a new Chrome tab: (1) open this project on claude.ai and start a new chat; (2) paste the starting prompt and send it; (3) rename the chat to the name above; (4) pin the new chat and unpin the old one; (5) read the sidebar back (new chat pinned with the right name, old one unpinned), close the tab, and give the owner the link: "Moved: <name>. Open: <link>." The new chat starts working on the prompt right away; that's expected. Never delete or archive the old chat. **Fallback:** if a step fails after the browser retries, or Chrome isn't connected (on a Chromebook, the extension only works while the owner is at it), say which step stopped and give the starting prompt and the name in two code blocks, with "Pin it, unpin the old one."
 
 ## Ideas for Inception (optional, about once a month)
 Inception gets better from how people actually use it. About once a month, at a Housekeeping (never mid-task), offer the owner a chance to share ideas. **Optional, and nothing is sent unless they pick it.**
@@ -98,6 +99,7 @@ A **module** is a project that does one specialized thing (the Inception project
 5. Move the topic's notes to the new project; the old one keeps only a pointer.
 
 ## Changelog
+- **alpha 1.9 (12/4/2026)**: RS runs on its own as soon as the chat was compressed, with a one-line note; with Claude in Chrome connected, Claude moves to the new chat itself (new chat, prompt, name, pin new, unpin old, link); code blocks only as a fallback after a Chrome step fails.
 - **alpha 1.6 (12/3/2026)**: the inbox check (HK and CE) always covers the whole inbox, every thread, with no date limit, and the report says how many threads were checked.
 - **alpha 1.3 (12/1/2026)**: starting a new module: with Claude in Chrome connected, Claude creates the project, sets its instructions, starts the first chat and names and pins it.
 - **alpha 1.2 (11/30/2026)**: RS is a numbered list of five steps and isn't finished until the new chat's prompt and name are in the reply; no daily limit on moving chats; later same-day chats are named "_v2", "_v3"; manuals point to skills instead of copying their rules; shared lists live in a shared Sheet; the update check no longer names a version in its own text.
