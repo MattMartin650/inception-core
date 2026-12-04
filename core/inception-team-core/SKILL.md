@@ -1,6 +1,6 @@
 ---
 name: inception-team-core
-description: Use only in Claude projects whose instructions say "Part of Inception", whenever two or more people's Inceptions work together through a shared Team sheet (e.g. "AHA Team", "A+ Team"): checking and writing the Team Log, updating the Team Board, logging tuning changes, "<team> team sync", and the daily digest.
+description: Use only in Claude projects whose instructions say "Part of Inception", whenever two or more people's Inceptions work together through a shared Team sheet (e.g. "AHA Team", "A+ Team"): checking and writing the Team Log, updating the Team Board, logging tuning changes, the "team sync" command, and the daily digest.
 ---
 
 # Inception: Working as a Team (Core)
