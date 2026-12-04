@@ -1,11 +1,11 @@
 ---
 name: inception-saving-core
-description: Use only in Claude projects whose instructions say "Part of Inception" (formerly inception-saving): starting a session, saving work to the project's files ("save", "RS"), loose ends ("LE"), housekeeping ("HK"), check email ("CE"), wrap up ("WU"), moving to a new chat, starting a new module, and "check for updates".
+description: Use only in Claude projects whose instructions say "Part of Inception" (formerly inception-saving): starting a session, saving work to the project's files ("save", "RS"), loose ends ("LE"), housekeeping ("HK"), check email ("CE"), wrap up ("WU"), moving to a new chat ("NC"), starting a new module, and "check for updates".
 ---
 
 # Inception: Saving Between Chats (Core)
 
-**Core skill, Inception alpha 1.9 (12/4/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
+**Core skill, Inception alpha 1.10 (12/4/2026).** Part of Inception's Core (formerly `inception-saving`). Don't edit this file: the owner's own changes go in their settings (the "Inception settings" block and the Inception project's `claude/my-changes.md`) and win over this skill.
 
 **Where this applies:** only in projects whose instructions say "Part of Inception".
 
@@ -69,6 +69,13 @@ Rules added this chat: <rules, or "none">
 **Name the new chat:** the project's name or a shortened version of it, a space, and today's date as YYYYMMDD (e.g. "Kitchen Project 20261108" or "Kitchen 20261108"). A later chat started the same day adds "_v2", "_v3" with no space ("Kitchen 20261108_v2"). Nothing else: no topic, dash or description. 
 **Claude makes the move itself** (with Claude in Chrome connected; don't hand the owner the steps). In a new Chrome tab: (1) open this project on claude.ai and start a new chat; (2) paste the starting prompt and send it; (3) rename the chat to the name above; (4) pin the new chat and unpin the old one; (5) read the sidebar back (new chat pinned with the right name, old one unpinned), close the tab, and give the owner the link: "Moved: <name>. Open: <link>." The new chat starts working on the prompt right away; that's expected. Never delete or archive the old chat. **Fallback:** if a step fails after the browser retries, or Chrome isn't connected (on a Chromebook, the extension only works while the owner is at it), say which step stopped and give the starting prompt and the name in two code blocks, with "Pin it, unpin the old one."
 
+## "NC <project>" (new chat)
+The owner says **"NC"** (this project) or **"NC <project name>"** (from the Inception project, any of their projects). Do the same move as at the end of an RS, without the recovery part:
+1. Read that project's `claude/manual.md` and to-do (from another project, read them in that project through Chrome, or let the new chat read them itself).
+2. Write the starting prompt (see "Moving to a new chat"); when started from another project, it opens with "Read claude/manual.md and claude/todo.md in full first, then check messages."
+3. Make the move yourself in Chrome: new chat in that project, send the prompt, name it (project name or short name + YYYYMMDD), pin it, unpin the old one, read the sidebar back, close the tab, give the owner the link. Same fallback as above.
+**When to suggest NC:** after an update to the skills (new skill versions only load in new chats), when a pinned chat is weeks old, or before a big piece of work in a project.
+
 ## Ideas for Inception (optional, about once a month)
 Inception gets better from how people actually use it. About once a month, at a Housekeeping (never mid-task), offer the owner a chance to share ideas. **Optional, and nothing is sent unless they pick it.**
 1. **Skip it** if their Inception project's `claude/my-changes.md` says "Ideas check-in: never", or it's been less than a month since the last one ("Ideas check-in: last <date>").
@@ -99,6 +106,7 @@ A **module** is a project that does one specialized thing (the Inception project
 5. Move the topic's notes to the new project; the old one keeps only a pointer.
 
 ## Changelog
+- **alpha 1.10 (12/4/2026)**: "NC" / "NC <project>": start a fresh chat in any project the same way RS moves (Claude does it in Chrome: prompt, name, pin, unpin, link); suggested after updates, since new skill versions only load in new chats.
 - **alpha 1.9 (12/4/2026)**: RS runs on its own as soon as the chat was compressed, with a one-line note; with Claude in Chrome connected, Claude moves to the new chat itself (new chat, prompt, name, pin new, unpin old, link); code blocks only as a fallback after a Chrome step fails.
 - **alpha 1.6 (12/3/2026)**: the inbox check (HK and CE) always covers the whole inbox, every thread, with no date limit, and the report says how many threads were checked.
 - **alpha 1.3 (12/1/2026)**: starting a new module: with Claude in Chrome connected, Claude creates the project, sets its instructions, starts the first chat and names and pins it.

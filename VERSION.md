@@ -1,11 +1,11 @@
 # Inception version
 
-Latest: alpha 1.9 (12/4/2026)
+Latest: alpha 1.10 (12/4/2026)
 
 | Skill | Version | Download |
 |---|---|---|
 | inception-commands-style-core | 1.8 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-commands-style-core-1.8.zip |
-| inception-saving-core | 1.9 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-saving-core-1.9.zip |
+| inception-saving-core | 1.10 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-saving-core-1.10.zip |
 | inception-browser-core | 0.6 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-browser-core-0.6.zip |
 
 ## Team add-on (only if your Inception is part of a team)
@@ -13,9 +13,10 @@ Not part of the standard setup and not in the update check. Only people whose In
 
 | Skill | Version | Download |
 |---|---|---|
-| inception-team-core | 1.0 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-team-core-1.0.zip |
+| inception-team-core | 1.1 | https://github.com/MattMartin650/inception-core/raw/main/releases/inception-team-core-1.1.zip |
 
 ## What's new
+- **1.10 (12/4/2026):** a new command, **NC** (new chat): say "NC" in a project, or "NC <project name>" from your Inception project, and your Claude starts a fresh chat there the same way a recovery save does: starting message sent, named with the date, pinned, old one unpinned, link given. Your Claude suggests it after updates, since new skill versions only load in new chats. To update from 1.9: one Update card for inception-saving-core.
 - **1.9 (12/4/2026):** when a chat gets long and compressed, your Claude now runs a recovery save (RS) on its own and tells you in one line, since you can't tell when it happened. With Claude in Chrome connected, it also moves you to the fresh chat itself: starts it, names it, pins it, unpins the old one and gives you the link (two code blocks to paste only if a Chrome step fails). To update from 1.8: one Update card for inception-saving-core. Also new: a Team add-on for Inceptions that work together (see above); only team members get it.
 - **1.8 (12/3/2026):** Chromebooks are supported. There's no Claude desktop app for a Chromebook, so you use claude.ai in Chrome with the Claude in Chrome extension. Two limits: you can't sign in to the Chromebook from your phone, and website work happens while you're at the Chromebook. Your Claude now knows this: it gives the Chromebook screenshot keys and never sends you to an app or remote screen you don't have. To update from 1.7: Update cards for inception-commands-style-core and inception-browser-core.
 - **1.7 (12/3/2026):** seven working habits from Matt's own setup, now for everyone: your Claude does what you ask now instead of suggesting later; keeps solving a problem instead of offering a shortcut while real fixes are left; lists the knock-on effects before proposing any change; checks whether a to-do is still needed before raising it; keeps your calendar tidy (times on the quarter hour, placeholders until the real invite, "To do:" items with an optional evening check); names downloaded files YYMMDD_What_it_is; books scheduler links once you paste the link; and emails open with a greeting and a line of context. To update from 1.6: one Update card for inception-commands-style-core.
